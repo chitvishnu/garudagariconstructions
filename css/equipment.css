@@ -1,0 +1,275 @@
+/*=========================================
+            MACHINERY & EQUIPMENT
+=========================================*/
+
+.equipment{
+
+    background:#ffffff;
+
+    padding:120px 0;
+
+}
+
+/*=========================
+      SECTION TITLE
+=========================*/
+
+.equipment .section-title{
+
+    max-width:760px;
+
+    margin:0 auto 70px;
+
+    text-align:center;
+
+}
+
+.equipment .section-tag{
+
+    display:inline-block;
+
+    color:#D4AF37;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    margin-bottom:18px;
+
+}
+
+.equipment .section-title h2{
+
+    font-size:52px;
+
+    color:#111;
+
+    margin-bottom:20px;
+
+    line-height:1.2;
+
+}
+
+.equipment .section-title p{
+
+    color:#666;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+/*=========================
+        LAYOUT
+=========================*/
+
+.equipment-wrapper{
+
+    display:grid;
+
+    grid-template-columns:1.1fr 1.4fr;
+
+    gap:35px;
+
+    align-items:center;
+
+}
+
+/*=========================
+        IMAGE
+=========================*/
+
+.equipment-image{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    box-shadow:0 18px 50px rgba(0,0,0,.12);
+
+}
+
+.equipment-image img{
+
+    width:100%;
+
+    height:680px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+
+}
+
+.equipment-image:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/*=========================
+        GRID
+=========================*/
+
+.equipment-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+/*=========================
+        CARD
+=========================*/
+
+.equipment-card{
+
+    background:#fff;
+
+    border:1px solid #ececec;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    transition:.35s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+.equipment-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#D4AF37;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.10);
+
+}
+
+.equipment-card h3{
+
+    font-size:22px;
+
+    color:#111;
+
+    margin-bottom:14px;
+
+    line-height:1.3;
+
+}
+
+.equipment-card p{
+
+    color:#666;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+/*=========================
+      RESPONSIVE
+=========================*/
+
+@media(max-width:1100px){
+
+.equipment-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+.equipment-image img{
+
+    height:500px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.equipment{
+
+    padding:90px 0;
+
+}
+
+.equipment .section-title h2{
+
+    font-size:40px;
+
+}
+
+.equipment-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.equipment-image img{
+
+    height:350px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.equipment{
+
+    padding:80px 0;
+
+}
+
+.equipment .section-title h2{
+
+    font-size:32px;
+
+}
+
+.equipment .section-title p{
+
+    font-size:15px;
+
+}
+
+.equipment-card{
+
+    padding:24px;
+
+}
+
+.equipment-card h3{
+
+    font-size:20px;
+
+}
+
+.equipment-image{
+
+    border-radius:14px;
+
+}
+
+.equipment-image img{
+
+    height:260px;
+
+}
+
+}
