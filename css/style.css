@@ -339,3 +339,8 @@ section{
     transform:scale(.95);
 
 }
+/* FORCE MOBILE MENU ICON BLACK */
+.menu-toggle,
+.menu-toggle i {
+    color: #111111 !important;
+}
